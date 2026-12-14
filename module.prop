@@ -1,0 +1,6 @@
+id=penforce
+name=PenChannelForce 手写笔通道强制使能
+version=v1.0
+versionCode=1
+author=Doubao
+description=强制保持 /proc/touchpanel/pencil_connected 为 1，并向触控固件下发 set pencil type，解除手写笔书写对蓝牙链路的依赖，解决多台平板互相抢占同一根笔的问题。支持 NT36523(OPPO Pad 一代) 与 NT36536(一加 Pad 2 Pro)。
